@@ -1,0 +1,6 @@
+{
+  "name": "Local Farmer Market Information System",
+  "description": "Karnataka farm-to-market crop availability, APMC market price comparison, mandi directory, and farmer portal in English and Kannada.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
